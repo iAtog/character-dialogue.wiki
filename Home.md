@@ -6,6 +6,6 @@ Useful links:
 - [YAML tutorial](https://www.educative.io/blog/yaml-tutorial/)
 <br>
 Pages:
-## ## 
+
 - Get started
-- etc## # ## 
+- etc
