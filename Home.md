@@ -11,5 +11,5 @@ Pages:
 - etc
 
 ## Media
-[![Adriianh](https://cdn.discordapp.com/attachments/921110961153265674/940709907349528646/unknown.png)](https://youtu.be/vIuBNSSHnRo "Adriianh")<br>
+[![Adriianh](https://media.discordapp.net/attachments/921110961153265674/940713731472642048/2022-02-08_14.59.25.png)](https://youtu.be/vIuBNSSHnRo "Adriianh")<br>
 Click the image to see the youtube video
