@@ -1,1 +1,1 @@
-test
+> The plugin is in BETA phase.
