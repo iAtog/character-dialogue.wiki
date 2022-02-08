@@ -11,4 +11,5 @@ Pages:
 - etc
 
 ## Media
-<iframe width="875" height="492" src="https://www.youtube.com/embed/vIuBNSSHnRo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[![Adriianh](https://cdn.discordapp.com/attachments/921110961153265674/940709907349528646/unknown.png)](https://youtu.be/vIuBNSSHnRo "Adriianh")<br>
+Click the image to see the youtube video
