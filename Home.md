@@ -5,6 +5,9 @@ Useful links:
 - [Spigot link](https://www.spigotmc.org/resources/95868/)
 - [YAML tutorial](https://www.educative.io/blog/yaml-tutorial/)
 <br>
+
+If you have a problem you can report it on the [issues page](https://github.com/iAtog/CharacterDialogue/issues).
+
 ## Media
 [![By Adriianh](https://media.discordapp.net/attachments/921110961153265674/940713731472642048/2022-02-08_14.59.25.png)](https://youtu.be/vIuBNSSHnRo "Adriianh")<br>
 Click the image to see the youtube video <br>
